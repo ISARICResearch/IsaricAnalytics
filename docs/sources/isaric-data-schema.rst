@@ -15,6 +15,8 @@ The Schema Transformation Pipeline
 
 The main transformation pipeline, that converts a raw, custom clinical dataset with an associated parser file to the ISARIC data schema format, is implemented by  :py:func:`~isaricanalytics.isaric_data_schema.transform_to_isaric_data_schema`. This function can produce either the basic ISARIC data schema outputs, which are the core and long tables, or, optionally, VERTEX-style, analysis-ready outputs, as described below.
 
+**Note** that there is also a `Jupyter notebook <https://github.com/ISARICResearch/IsaricAnalytics/blob/main/notebooks/vertex-workflow.ipynb>`_ demonstrating some of the content below.
+
 .. _schema-transformation-basic:
 
 Basic Schema Outputs
